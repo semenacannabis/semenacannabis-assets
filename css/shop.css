@@ -445,3 +445,6 @@ body.ordering-process .sale-bar {
 .scf .scf-body fieldset > div { float: none !important; width: auto !important; display: block !important; margin: 0 !important; padding: 0 !important; flex: 0 0 auto !important; }
 .scf .scf-body label.filter-label { padding: 8px 12px !important; margin: 0 !important; line-height: 1.2 !important; }
 .scf .scf-body label.filter-label:before, .scf .scf-body label.filter-label:after { display: none !important; content: none !important; }
+
+/* Rozbalovací menu ☰ (Genetické linie, Značky…) nad obsahem stránky – vlastní bloky se z-index ho jinak překrývaly */
+#header .menu-helper { z-index: 1001; }
