@@ -925,6 +925,8 @@
     '.scm-title{margin:0 0 4px;font-size:22px;line-height:1.2;font-weight:700;color:#1c2b23;letter-spacing:-.02em;text-transform:none}' +
     '.scm-title span{color:#2a7d46}' +
     '.scm-sub{margin:0 0 16px;font-size:14.5px;line-height:1.5;color:#555}' +
+    '.scm-age{display:flex;align-items:center;gap:8px;margin:-8px 0 16px;font-size:13px;line-height:1.4;color:#555}' +
+    '.scm-age b{flex:0 0 auto;padding:3px 8px;border-radius:999px;background:#2a7d46;color:#fff;font-size:11px;line-height:1;font-weight:700;letter-spacing:.04em}' +
     '.scm .scm-all{font-size:13px;font-weight:700;color:#2a7d46;white-space:nowrap;margin-bottom:18px}' +
     '.scm .scm-all:hover{text-decoration:underline}' +
     '.scm-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding-bottom:6px}' +
@@ -1062,7 +1064,8 @@
       el.className = 'scm';
       el.innerHTML = '<div class="scm-head"><div><p class="scm-kicker">Merch od seedbank</p>' +
         '<h3 class="scm-title">Přibal si <span>kus značky</span></h3>' +
-        '<p class="scm-sub">Sběratelské kousky s logem výrobců.</p></div>' +
+        '<p class="scm-sub">Sběratelské kousky s logem výrobců.</p>' +
+        '<p class="scm-age"><b>18+</b><span>Merch prodáváme jen plnoletým. Při objednávce je nutné ověření věku.</span></p></div>' +
         '<a class="scm-all" href="/merch/">Celý merch →</a></div>' +
         '<div class="scm-grid">' + list.map(card).join('') + '</div>' +
         (list.length > 6 ? '<button type="button" class="scm-more">Zobrazit další</button>' : '');
