@@ -1065,7 +1065,7 @@
       el.innerHTML = '<div class="scm-head"><div><p class="scm-kicker">Merch od seedbank</p>' +
         '<h3 class="scm-title">Přibal si <span>kus značky</span></h3>' +
         '<p class="scm-sub">Sběratelské kousky s logem výrobců.</p>' +
-        '<p class="scm-age"><b>18+</b><span>Merch prodáváme jen plnoletým. Při objednávce je nutné ověření věku.</span></p></div>' +
+        '<p class="scm-age"><b>18+</b><span>Merch v tomhle boxu je jen pro plnoleté. Když si ho přidáš, v objednávce ti ověříme věk.</span></p></div>' +
         '<a class="scm-all" href="/merch/">Celý merch →</a></div>' +
         '<div class="scm-grid">' + list.map(card).join('') + '</div>' +
         (list.length > 6 ? '<button type="button" class="scm-more">Zobrazit další</button>' : '');
